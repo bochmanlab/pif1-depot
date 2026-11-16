@@ -52,7 +52,18 @@
    ]
   },
   "features": {
-   "domains": [],
+   "domains": [
+    {
+     "name": "PIF1-like helicase (Pfam PF05970)",
+     "start": 369,
+     "end": 581
+    },
+    {
+     "name": "DNA helicase Pif1, 2B domain (Pfam PF21530)",
+     "start": 640,
+     "end": 681
+    }
+   ],
    "regions": [
     {
      "name": "Disordered",
