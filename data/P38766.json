@@ -1579,7 +1579,7 @@
     "primary_count": 97,
     "additional_count": 72,
     "review_count": 43,
-    "total_count": 308
+    "total_count": 309
    },
    "systematic": "YHR031C"
   },
@@ -2471,6 +2471,18 @@
     "reference": "Qian W, et al. (2012)",
     "pmid": 23103169,
     "experiment": "homozygous diploid, competitive growth"
+   },
+   {
+    "phenotype": "resistance to chemicals: increased",
+    "mutant_type": "null",
+    "alleles": [
+     "rrm3-\u0394"
+    ],
+    "chemicals": [],
+    "strain": "S288C",
+    "reference": "Zewail A, et al. (2003)",
+    "pmid": 12615994,
+    "experiment": "systematic mutation set"
    }
   ]
  }
