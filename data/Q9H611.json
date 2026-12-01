@@ -337,8 +337,21 @@
   "modelCreatedDate": "2025-08-01T00:00:00Z"
  },
  "literature": {
-  "count": 319,
+  "count": 320,
   "papers": [
+   {
+    "pmid": "43088524",
+    "title": "Integrated Pan-Cancer Profiling of the Human Lysine Deacetylase Superfamily Identifies SIRT7 as a Central Regulator of Genome Stability and Cancer Progression",
+    "authors": [
+     "Marate S",
+     "Nayak VR",
+     "Choudhary N",
+     "et al."
+    ],
+    "journal": "Curr Issues Mol Biol",
+    "year": "2026",
+    "date": "2026 Nov 15"
+   },
    {
     "pmid": "42575689",
     "title": "Human PIF1 clears secondary DNA structures by coupled DNA unwinding and rewinding activities",
@@ -837,19 +850,6 @@
      "et al."
     ],
     "journal": "Nucleic Acids Res",
-    "year": "2024",
-    "date": "2024 Feb 28"
-   },
-   {
-    "pmid": "38105973",
-    "title": "Cdc13 exhibits dynamic DNA strand exchange in the presence of telomeric DNA",
-    "authors": [
-     "Nickens DG",
-     "Feng Z",
-     "Shen J",
-     "et al."
-    ],
-    "journal": "bioRxiv",
     "year": "2024",
     "date": "2024 Feb 28"
    }
