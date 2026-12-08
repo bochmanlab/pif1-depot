@@ -1390,6 +1390,7 @@
    "MRE11",
    "MRS4",
    "NDL1",
+   "NDT80",
    "NFI1",
    "NPL3",
    "NUP84",
@@ -1435,6 +1436,7 @@
    "RAD57",
    "RAD9",
    "RBD2",
+   "RDH54",
    "REV1",
    "REV3",
    "RFC5",
@@ -1489,8 +1491,8 @@
    "YKU80",
    "YMR262W"
   ],
-  "genetic_count": 179,
-  "interaction_rows": 358,
+  "genetic_count": 181,
+  "interaction_rows": 363,
   "summary": {
    "name_description": "Petite Integration Frequency",
    "description": "DNA helicase, potent G-quadruplex DNA binder/unwinder; possesses strand annealing activity; promotes DNA synthesis during break-induced replication; involved in crossover recombination; works with Hrq1p to maintain telomere length homeostasis; translation from different start sites produces mitochondrial (DNA repair and recombination) and nuclear (catalytic inhibitor of telomerase) isoforms; mutations affect Zn, Fe homeostasis; regulated by Rad53p-dependent phosphorylation in rho0 cells",

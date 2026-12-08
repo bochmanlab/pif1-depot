@@ -1487,7 +1487,7 @@
    "YOR238W"
   ],
   "genetic_count": 351,
-  "interaction_rows": 779,
+  "interaction_rows": 780,
   "summary": {
    "name_description": "rDNA Recombination Mutation",
    "description": "DNA helicase involved in rDNA replication and Ty1 transposition; binds to and suppresses DNA damage at G4 motifs in vivo; relieves replication fork pauses at telomeric regions; deletion or inactivation of helicase function suppresses chromosome instability (CIN) associated with centromere or kinetochore defects; structurally and functionally related to Pif1p",
@@ -1579,7 +1579,7 @@
     "primary_count": 97,
     "additional_count": 72,
     "review_count": 43,
-    "total_count": 309
+    "total_count": 310
    },
    "systematic": "YHR031C"
   },
